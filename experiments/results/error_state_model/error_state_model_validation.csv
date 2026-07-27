@@ -1,0 +1,5 @@
+case,speed_mps,steering_rad,reference_curvature_1pm,final_lateral_error_m,expected_lateral_error_m,final_heading_error_rad,expected_heading_error_rad,passed
+offset_only,2.0,0.0,0.0,0.5,0.5,0.0,0.0,True
+heading_only,2.0,0.0,0.0,0.20000000000000015,0.2,0.1,0.1,True
+steering_input,2.0,0.05,0.0,0.29981829194427634,0.2998182919442762,0.30284675953967294,0.30284675953967294,True
+curvature_feedforward,2.0,0.06604,0.2,0.0,0.0,0.0,0.0,True

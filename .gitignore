@@ -1,0 +1,38 @@
+build/
+gym/f110_gym.egg-info/
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+flycheck_*
+docs/_build/
+
+# Local environments
+.venv/
+venv/
+f1tenth_env/
+.env
+
+# Temporary and backup files
+*.before_*
+*.save
+*.bak
+*~
+
+# Generated raw experiment runs
+experiments/results/**/*_[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]_[0-9][0-9][0-9][0-9][0-9][0-9].csv
+experiments/results/**/*_[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9]_[0-9][0-9][0-9][0-9][0-9][0-9].png
+experiments/results/delay_robustness/*_delay_*.csv
+experiments/results/wheelbase_robustness/*_wheelbase_*.csv
+experiments/results/noise_robustness_multiseed/noise_multiseed_runs.csv
+
+# Keep curated summaries and representative figures explicitly copied
+!experiments/results/**/
+!experiments/results/**/*summary.csv
+!experiments/results/**/*summary.png
+!experiments/results/**/*aggregate.csv
+!experiments/results/**/*aggregate.png

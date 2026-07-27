@@ -1,0 +1,6 @@
+case,expected_lateral_error_m,actual_lateral_error_m,expected_heading_error_rad,actual_heading_error_rad,segment_index,segment_fraction,passed
+left_of_path,0.5,0.5,0.0,0.0,0,0.3,True
+right_of_path,-0.5,-0.5,0.0,0.0,0,0.3,True
+positive_heading_error,0.0,0.0,0.2,0.20000000000000018,0,0.3,True
+angle_wrap_at_pi,0.0,-0.0,0.05,0.04999999999999982,0,0.7,True
+projection_clipped_to_endpoint,1.0,1.0,0.0,0.0,0,1.0,True
